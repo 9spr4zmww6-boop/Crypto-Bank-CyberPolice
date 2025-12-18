@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Кабинет</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar navbar-dark bg-primary">
+  <div class="container">
+    <span class="navbar-brand">Crypto Bank</span>
+    <button class="btn btn-light btn-sm" onclick="logout()">Выйти</button>
+  </div>
+</nav>
+
+<div class="container mt-4">
+  <h4 id="welcome"></h4>
+
+  <!-- CSS карта -->
+  <div class="bank-card my-4">
+    <div class="logo">Crypto Bank</div>
+    <div class="chip"></div>
+    <div class="number" id="cardNumber">**** **** **** ****</div>
+    <div class="holder" id="cardHolder"></div>
+  </div>
+
+  <div class="card p-3 mb-3">
+    <h5>Баланс</h5>
+    <h3 id="balance"></h3>
+  </div>
+
+  <div class="card p-3 mb-3">
+    <h5>Импорт банковской карты</h5>
+    <input id="cardName" class="form-control mb-2" placeholder="Название карты">
+    <input id="cardNum" class="form-control mb-2" placeholder="Номер карты">
+    <button class="btn btn-outline-primary" onclick="addCard()">Добавить карту</button>
+    <ul id="cards" class="mt-2"></ul>
+  </div>
+
+  <div class="card p-3 mb-3">
+    <h5>Перевод</h5>
+    <input id="transferAmount" class="form-control mb-2" placeholder="Сумма">
+    <button class="btn btn-primary" onclick="transfer()">Отправить</button>
+  </div>
+
+  <div class="card p-3">
+    <h5>История операций</h5>
+    <ul id="history"></ul>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
